@@ -1,0 +1,39 @@
+body{
+    padding:5px;
+    font-family:Times New Roman;
+    background-color:  #f8f6f1;;
+}
+
+.blog{
+    margin-top:20px;
+}
+
+.blog img{
+    width:200px;
+    height:150px;
+}
+
+.left {
+    width: 300px;
+    margin: 10px;
+}
+.left input{
+    margin: 5px;
+}
+
+.top{
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+
+}
+.right{
+    width: 150px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+input[type="text"]{
+    border: 1px solid;
+    
+}
